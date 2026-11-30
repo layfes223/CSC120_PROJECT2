@@ -1,0 +1,31 @@
+1. DOMAIN
+    Problem Domain: The Coconut Grove Sailing Club needs a program that can manage information on its fleet of boats.
+    The system must store vital identifiers of each boat, add or remove boats to the system, and track costs.
+    1.1 Boat
+    1.2 Fleet
+    1.3 Fleet Management System
+    1.4 The user is the actor in this situation
+2. FUNCTION POINTS
+    2.1 Actions performed by User
+        2.11 Add or remove boats from the array list
+        2.12 Print fleet inventory
+        2.13 Request permission to spend money
+        2.14 Exit the system
+    2.2 Actions performed by non-actors (aka the program)
+        2.21 Load fleet from FleetData.csv
+        2.22 Save + Read fleet data to FleetData.db
+        2.23 Allow expense requests if spending limits are not exceeded
+3. SCENARIOS
+    3.1 Loading data from CSV using a Command Line
+        3.11 Create Boat Objects + Store them in ArrayList
+        3.12 Run Fleet Management System menu
+        3.13 Exit and save data to FleetData.db
+    3.2 Running once FleetData.db exists
+        3.21 Read and load database and load boats into array
+        3.22 Run Fleet Management System menu
+        3.23 Save changes to FleetData.db on exit
+    3.3 Print Fleet
+    3.4 Add Boat to array list (Fleet)
+    3.5 Remove boat from array list
+    3.6 Request Expense
+    3.7 Exit program

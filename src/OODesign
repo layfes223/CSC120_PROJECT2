@@ -1,0 +1,41 @@
+1. CLASSES AND OBJECTS
+    1.1 Boat Class to create Boat Object
+    1.2 Fleet Management System Class to run menu options
+2. DATA TYPES
+    2.1 Boat Data Types (all private)
+        2.11 Boat Type --> Enum (RESTRICTED TO TWO TYPES: SAILING OR POWER)
+        2.12 Boat Name --> String
+        2.13 Boat Year --> int / Integer
+        2.14 Boat Model --> String
+        2.15 Boat Length --> int / Integer
+        2.16 Boat Price --> double
+        2.17 Boat Expenses --> double (mutable) --> not included in csv file
+        2.18 Boat Budget --> double --> not included in csv file
+    2.2 Fleet Management System Data
+        2.21 Original CSV file --> imported data
+        2.22 Fleet --> Array List (private and mutable)
+        2.23 DBFile --> String (private and final)
+3. METHODS
+    3.1 Boat Methods
+        3.11 Constructor public boat(boatType, boatName, boatYear, boatModel, boatLength, boatPurchasePrice) --> creates default Boat
+            3.11A Set boatExpenses = 0.0;
+        3.12 public String getName --> Returns name of Boat
+        3.13 public double getPurchasePrice()
+        3.14 public double getExpenses()
+        3.15 public double getRemainingBudget() --> Returns available spending budget
+            3.15A remainingBudget = purchasePrice - expenses;
+        3.16 public boolean addExpense(double amount)  --> Determine whether a new expense is allowed
+            3.16A Returns true or false
+        3.17 public String toString --> Generate + Display fleet data
+    3.2 FleetManagementSystem Methods
+        3.21 public static void main(Sting[] args) --> Run overall program
+        3.22 private static void loadFromCSV(String csvfile) --> Loads data from CSV file
+        3.23 private static void loadDataBase() --> Loads db file
+        3.24 private static void saveDataBase() --> Saves the fleet changes to db on exit
+        3.25 private static void displayMenu() --> Show options to user
+        3.26 private static void printFleet() --> Display fleet reports
+        3.27 private static void addBoat(Scanner keyboard) --> Creates new Boat object
+        3.28 private static void removeBoat(Scanner keyboard) --> Remove a boat from the array
+        3.29 private static void requestExpense(Scanner keyboard) --> Process expense requests
+        3.30 private static Boat findBoat(String name) --> Helper method to find boats
+            3.30A Returns Boat or null
